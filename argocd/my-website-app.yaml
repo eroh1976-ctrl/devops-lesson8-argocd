@@ -1,0 +1,23 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: my-website
+  namespace: argocd
+spec:
+  project: default
+
+  source:
+    repoURL: https://github.com/eroh1976-ctrl/devops-lesson8-argocd.git
+    targetRevision: main
+    path: ex5
+
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: student-apps
+
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true
