@@ -9,6 +9,6 @@ spec:
     app: my-website
   ports:
     - name: http
-      port: 80
-      targetPort: 80
+      port: 8888
+      targetPort: 8888
       nodePort: 30080
