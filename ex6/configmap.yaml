@@ -27,7 +27,7 @@ data:
       </style>
     </head>
     <body>
-      <h1>Hello DevOps Class!</h1>
+      <h1>Hello DevOps - Erez Class!</h1>
       <p>Deployed via ArgoCD</p>
       <p>Powered by Kubernetes and GitOps</p>
     </body>
